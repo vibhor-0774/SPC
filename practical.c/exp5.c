@@ -1,0 +1,23 @@
+#include <stdio.h>
+int main() {
+ char name[50];
+ int age; float marks1, marks2, marks3;
+printf("Enter Student Name: ");
+scanf("%s", name);
+printf("Enter Age: ");
+scanf("%d", &age);
+printf("Enter marks in Subject 1: ");
+scanf("%f", &marks1);
+printf("Enter marks in Subject 2: ");
+scanf("%f", &marks2);
+printf("Enter marks in Subject 3: ");
+scanf("%f", &marks3);
+printf("\n----- Student Details -----\n");
+printf("Name: %s\n", name);
+printf("Age: %d\n", age);
+printf("Subject 1 Marks: %.2f\n", marks1);
+printf("Subject 2 Marks: %.2f\n", marks2);
+printf("Subject 3 Marks: %.2f\n", marks3);
+return 0;
+}
+
